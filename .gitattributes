@@ -1,0 +1,2 @@
+# Treat CSVs as text for sane diffs
+*.csv text

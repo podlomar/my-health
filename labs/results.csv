@@ -1,0 +1,11 @@
+date,panel,test,value,unit,ref_low,ref_high,flag,source_file
+2026-01-01,CBC,hemoglobin,,g/L,135,175,,2026-01-01_cbc.pdf
+2026-01-01,CBC,ferritin,,ug/L,30,400,,2026-01-01_cbc.pdf
+2026-01-01,thyroid,TSH,,mIU/L,0.4,4.0,,2026-01-01_thyroid.pdf
+2026-01-01,thyroid,free_T4,,pmol/L,12,22,,2026-01-01_thyroid.pdf
+2026-01-01,vitamins,vitamin_D_25OH,,nmol/L,75,150,,2026-01-01_vitamins.pdf
+2026-01-01,vitamins,vitamin_B12,,pmol/L,150,650,,2026-01-01_vitamins.pdf
+2026-01-01,inflammation,CRP,,mg/L,0,5,,2026-01-01_inflammation.pdf
+2026-01-01,lyme,borrelia_IgG_ELISA,,,,,,2026-01-01_lyme.pdf
+2026-01-01,lyme,borrelia_IgM_ELISA,,,,,,2026-01-01_lyme.pdf
+2026-01-01,lyme,borrelia_immunoblot_IgG,,,,,,2026-01-01_lyme.pdf
